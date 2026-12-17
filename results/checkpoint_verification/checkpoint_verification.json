@@ -1,9 +1,0 @@
-{
-    "verified_checkpoints": 54,
-    "validation_inferences": 73170,
-    "test_inferences": 146286,
-    "total_class_mismatches": 0,
-    "max_probability_difference": 2.980194091506405e-08,
-    "max_metric_difference": 0.0,
-    "status": "PASS"
-}

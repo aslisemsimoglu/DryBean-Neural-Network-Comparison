@@ -1,54 +1,38 @@
-# Virtual environments
-.venv/
-.venv_clean/
-
-# IDE configuration
-.idea/
-
-# Dataset artifacts
-data/raw/
-data/processed/
-data/splits/
-
-# Model artifacts
-models/checkpoints/
-models/final/
-*.pt
-*.pth
-*.ckpt
-
-# Runtime artifacts
-logs/
-runs/
-*.log
-
-# Python caches
-__pycache__/
-*.py[cod]
-.pytest_cache/
-
-# Local reports
-reports/
-~$*
-
-# Environment variables and local credentials
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.pfx
-
-# Test and coverage artifacts
-.coverage
-htmlcov/
-.mypy_cache/
-.ruff_cache/
-
-# Operating system artifacts
-.DS_Store
-Thumbs.db
-Desktop.ini
-
-# Temporary artifacts
-*.tmp
+﻿*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/scripts/
+/scripts/*
+!/scripts/prepare_matlab_reference.py
+!/scripts/train_python_l9.py
+!/scripts/analyze_python_l9.py
+!/data/
+/data/*
+!/data/matlab_reference/
+!/data/matlab_reference/**
+!/results/
+/results/*
+!/results/python_l9/
+!/results/python_l9/**
+!/figures/
+/figures/*
+!/figures/python_l9/
+!/figures/python_l9/**
+!/models/
+/models/*
+!/models/python_l9/
+!/models/python_l9/**
+!/reports/
+/reports/*
+!/reports/YSA_Final_Raporu_250763501.docx
+!/reports/YSA_Final_Raporu_250763501.pdf
+**/__pycache__/
+**/*.pyc
+**/*.tmp
+**/*.log
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/~$*

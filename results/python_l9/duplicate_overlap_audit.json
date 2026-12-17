@@ -1,0 +1,5 @@
+{
+  "train_validation": 6,
+  "train_test": 30,
+  "validation_test": 0
+}

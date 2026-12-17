@@ -1,0 +1,34 @@
+{
+  "dataset": "UCI Dry Bean",
+  "total_samples": 13611,
+  "features": 16,
+  "classes": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "split": "60_40",
+  "partition_sizes": {
+    "train": 7351,
+    "validation": 816,
+    "test": 5444
+  },
+  "source_mat_sha256": "2320c591dc5a1c961a17972bf912e227c6e1a73e8c692209994963c2a1c7bc16",
+  "source_xlsx_sha256": "8cde5fe95c644a7809b7113f88c41ea9c141f8572859b3accc37df0acc6e4b56",
+  "source_results_sha256": "b1ad2f51a643744e8098f0275fee4fd7fd663cceb34efc3d7639f6517ffb2b9c",
+  "preprocessing": "Original MATLAB standardized features",
+  "duplicate_rows": 68,
+  "partition_overlap": 0,
+  "index_alignment_verified": true,
+  "files": {
+    "matlab_results.csv": "b1ad2f51a643744e8098f0275fee4fd7fd663cceb34efc3d7639f6517ffb2b9c",
+    "split_indices.npz": "daeb691f82f34011b18530ab8b1e1d175f84e206445d2d3d8db9618ab8ab895b",
+    "test.csv": "eb6a000a805755cd6904f681ee43797ba626a8ad6cba8c336efac001a4d1d992",
+    "train.csv": "687f9ad096024824888b79926236052e52dd9410fc23543a0db2513dff282f51",
+    "validation.csv": "2009e7f2e6d83c9618f125ef2fcd2151f6a02fe7226d3e03b0b26000227dc1e9"
+  }
+}
